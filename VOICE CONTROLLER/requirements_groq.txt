@@ -1,0 +1,7 @@
+groq
+SpeechRecognition
+pyttsx3
+PyAudio
+mss
+Pillow
+pyautogui

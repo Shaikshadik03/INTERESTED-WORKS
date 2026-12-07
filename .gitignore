@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Downloads & Empty Scratch
+VIDEO DOWNLOADER/Downloads_YT/
+WORKFLOWS/
+
+# OS
+.DS_Store
+Thumbs.db
